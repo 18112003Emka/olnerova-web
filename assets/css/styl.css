@@ -245,3 +245,5 @@ footer a{color:var(--mute)}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
 }
+/* fotka v hlavičke čiernobiela, aby ladila s mentolovou */
+.hero-foto img{filter:grayscale(1) contrast(1.1) brightness(.78)}
