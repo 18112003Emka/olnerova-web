@@ -247,3 +247,10 @@ footer a{color:var(--mute)}
 }
 /* fotka v hlavičke čiernobiela, aby ladila s mentolovou */
 .hero-foto img{filter:grayscale(1) contrast(1.1) brightness(.78)}
+/* === doladenie: menšie meno, jednotné písmo, tlmenejšia mäta === */
+:root{
+  --bronze:#79c2a5;   /* tlmenejšia mentolová */
+  --bone:#dfece5;     /* text – len jemný nádych mäty */
+  --sans:"Courier Prime","Courier New",Courier,monospace;
+}
+.hero h1{font-size:clamp(44px,8.5vw,132px);letter-spacing:0}
